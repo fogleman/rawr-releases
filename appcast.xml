@@ -7,6 +7,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Betas of rawr</description>
     <language>en</language>
     <item>
+      <title>Beta 54</title>
+      <pubDate>Sat, 28 Nov 2026 00:18:03 +0000</pubDate>
+      <link>https://github.com/fogleman/rawr-releases/releases/tag/054-2026.11.28</link>
+      <sparkle:version>54</sparkle:version>
+      <sparkle:shortVersionString>Beta 54</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
+      <rawr:sourceCommit>6fa40cdcf9d3ea6acbeba834f03d27c7f4299a75-dirty</rawr:sourceCommit>
+      <description sparkle:format="markdown"><![CDATA[
+- Small fixes and improvements.
+]]></description>
+      <enclosure url="https://github.com/fogleman/rawr-releases/releases/download/054-2026.11.28/rawr-054-2026.11.28.zip" length="9074550" type="application/octet-stream" sparkle:edSignature="6E/lyZ8Z/bMoSDZGHdGVzJld4h929xd/Lo9zTw+Kazu0BIiS5LwPZE27bWFRFClNMjxczilGH1v1/L04vd/HDw=="></enclosure>
+    </item>
+    <item>
       <title>Beta 53</title>
       <pubDate>Sat, 31 Oct 2026 02:19:19 +0000</pubDate>
       <link>https://github.com/fogleman/rawr-releases/releases/tag/053-2026.10.31</link>
@@ -117,6 +130,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PxQ3Lq8YV5JjgHn2rNH8ixe6kCaGR4/BG12vw8+Jm1jpPurXBJbi4979nAKQ0ZHtb976bb9vZICX/ooCha8zDg==
-length: 9150
+edSignature: 109tb9RodLmb2VXtHDB+y8sai93FBs+5RDCMi7RFHFhW59z4DxxquFhgN4nTgBdO2/G9fRZFQuAdoPzEcHbMDw==
+length: 10029
 -->
