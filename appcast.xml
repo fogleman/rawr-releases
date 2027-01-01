@@ -7,6 +7,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Betas of rawr</description>
     <language>en</language>
     <item>
+      <title>Beta 56</title>
+      <pubDate>Fri, 01 Jan 2027 23:06:57 +0000</pubDate>
+      <link>https://github.com/fogleman/rawr-releases/releases/tag/056-2027.01.01</link>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>Beta 56</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
+      <rawr:sourceCommit>ac0f234f5143fcfae4f9604c3b195236086c234f-dirty</rawr:sourceCommit>
+      <description sparkle:format="markdown"><![CDATA[
+- Small fixes and improvements.
+]]></description>
+      <enclosure url="https://github.com/fogleman/rawr-releases/releases/download/056-2027.01.01/rawr-056-2027.01.01.zip" length="9076264" type="application/octet-stream" sparkle:edSignature="7i5BmLnqRMgFwG9uCecqXfjtHXhq8WHQWXXjSX8f9v0bBxgrav9btdtKfGCrd8X/uZ93o51jpFecl0UGz8o/Cw=="></enclosure>
+    </item>
+    <item>
       <title>Beta 55</title>
       <pubDate>Thu, 31 Dec 2026 01:19:51 +0000</pubDate>
       <link>https://github.com/fogleman/rawr-releases/releases/tag/055-2026.12.31</link>
@@ -128,21 +141,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
       <enclosure url="https://github.com/fogleman/rawr-releases/releases/download/047-2026.10.20/rawr-047-2026.10.20.zip" length="9110681" type="application/octet-stream" sparkle:edSignature="pxMZlp0flku7EgyqHPKkn79RpqGAko+rY2SAxMmyxmJBLLYjTfph+HVFPBveNIqqFD/5MzZRAdf+7OyZNZyPCA=="></enclosure>
     </item>
-    <item>
-      <title>Beta 46</title>
-      <pubDate>Mon, 19 Oct 2026 16:39:40 +0000</pubDate>
-      <link>https://github.com/fogleman/rawr-releases/releases/tag/046-2026.10.19</link>
-      <sparkle:version>46</sparkle:version>
-      <sparkle:shortVersionString>Beta 46</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <rawr:sourceCommit>a015f206d4fef827a7f19d7ff153bb5f231edaa0</rawr:sourceCommit>
-      <description sparkle:format="markdown"><![CDATA[
-- Small fixes and improvements.
-]]></description>
-      <enclosure url="https://github.com/fogleman/rawr-releases/releases/download/046-2026.10.19/rawr-046-2026.10.19.zip" length="9103106" type="application/octet-stream" sparkle:edSignature="0db3Tmty0nSOlz5D4wn4SGVe7Q07cO0AxZ+F55Rtd+BaTGZGWou9tZ4KRr2gug3+cJQ6z2IUeqflv5JmJZWUCA=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: SbuyTALFrTK7s2MKhI1tA9JWxxzgtcB6oTR1ktK9wpj0uQlEDXw8PAxGKqx48pH+ttGSx4fwuzwagXjMK/6oDQ==
-length: 10908
+edSignature: Ld333A3TR5ZEJa+/ztAnB/vbQQWUSsrP1rK4dDrjAL708IvM9sfEFSSKftgIuLaRxp1LtzlYcoi0xffZJqeyBw==
+length: 10914
 -->
